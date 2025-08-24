@@ -1,0 +1,12 @@
+torch>=1.12.1
+transformers
+pytorch-lightning
+pandas
+faiss-cpu
+matplotlib
+Pillow
+pyyaml
+gradio
+numpy
+scikit-learn
+tqdm

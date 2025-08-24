@@ -1,0 +1,25 @@
+# configs/fashion.yaml
+
+domain: fashion
+
+dataset_file: dataset/fashiondata.csv
+image_folder: dataset/images/
+
+output_dir: outputs/fashion/
+save_model_dir: outputs/fashion/fashionclip_model
+
+pretrained_model: patrickjohncyh/fashion-clip
+freeze_image_encoder: true
+device: cuda
+
+batch_size: 8
+num_epochs: 2
+learning_rate: 1e-4
+eval_every: 1
+seed: 42
+
+text_column: text
+image_column: image_path
+
+faiss_index_file: outputs/fashion/faiss.index
+embedding_output: outputs/fashion/image_embeddings.npy
